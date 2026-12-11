@@ -1,0 +1,8 @@
+[
+  {"slug":"movies-next","title":"Prossimi Film","label":"PROSSIMI\n+FILM","caption":"","type":"movie","catalogId":"recent-based-movies","bg":["#2A0A00","#E2551B"],"glow":"#FF9A3C"},
+  {"slug":"series-next","title":"Prossime Serie","label":"PROSSIME\n+SERIE","caption":"","type":"series","catalogId":"recent-based-series","bg":["#001B3A","#1B7FE2"],"glow":"#6FB8FF"},
+  {"slug":"anime-next","title":"Prossimi Anime","label":"PROSSIMI\n+ANIME","caption":"","type":"series","catalogId":"recent-based-anime","bg":["#1A0030","#C21B8E"],"glow":"#FF6FD0"},
+  {"slug":"movies-rewatch","title":"Film Da Rivedere","label":"+FILM DA\nRIVEDERE","caption":"","type":"movie","catalogId":"watched-movies","bg":["#1A1A1A","#8A6A1B"],"glow":"#FFD26F"},
+  {"slug":"series-rewatch","title":"Serie Da Rivedere","label":"+SERIE DA\nRIVEDERE","caption":"","type":"series","catalogId":"watched-series","bg":["#0A1F1A","#1B8A6A"],"glow":"#6FFFD0"},
+  {"slug":"anime-rewatch","title":"Anime Da Rivedere","label":"+ANIME DA\nRIVEDERE","caption":"","type":"series","catalogId":"watched-anime","bg":["#2A0A1A","#B83A6A"],"glow":"#FF8FB8"}
+]
