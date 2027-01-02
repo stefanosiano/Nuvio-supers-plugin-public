@@ -1,0 +1,667 @@
+[
+  {
+    "id": "genres-tv",
+    "title": "Serie per generi",
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "folders": [
+      {
+        "id": "genre-tv-action",
+        "title": "Azione & Fantastico",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-action.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "10759|37|10765",
+              "withoutGenres": "10763,10767,16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "10759|37|10765",
+              "withoutGenres": "10763,10767,16"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-comedy",
+        "title": "Commedia",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-comedy.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "35",
+              "withoutGenres": "10763,10767,16,10764"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "35",
+              "withoutGenres": "10763,10767,16,10764"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-drama",
+        "title": "Dramma",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-drama.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "18|10766",
+              "withoutGenres": "10763,10767,80,16,10751,10762,10764,35"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "18|10766",
+              "withoutGenres": "10763,10767,80,16,10751,10762,10764,35"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-crime",
+        "title": "Crime & Mistero",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-crime.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "80|9648",
+              "withoutGenres": "10763,10767,16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362|315058"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "80|9648",
+              "withoutGenres": "10763,10767,16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362|315058"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-thriller",
+        "title": "Thriller & Horror",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-thriller.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 15,
+              "withKeywords": "12565|209817|217282|207767|319190|298530|336497|316362|315058",
+              "withoutGenres": "10763,10767,16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 10,
+              "withKeywords": "12565|209817|217282|207767|319190|298530|336497|316362|315058",
+              "withoutGenres": "10763,10767,16"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-anime",
+        "title": "Anime & Young Adult",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-anime.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Anime Recenti",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "16",
+              "withoutGenres": "10763,10767,10751,10762",
+              "withOriginCountry": "JP"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Anime Popolari",
+            "filters": {
+              "voteCountGte": 10,
+              "withGenres": "16",
+              "withoutGenres": "10763,10767,10751,10762",
+              "withOriginCountry": "JP"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Young Adult Recenti",
+            "filters": {
+              "voteCountGte": 15,
+              "withGenres": "16",
+              "withoutGenres": "10763,10767,10751,10762",
+              "withOriginCountry": "AD|AE|AF|AG|AI|AL|AM|AN|AO|AQ|AR|AS|AT|AU|AW|AZ|BA|BB|BD|BE|BF|BG|BH|BI|BJ|BM|BN|BO|BR|BS|BT|BU|BV|BW|BY|BZ|CA|CC|CD|CF|CG|CH|CI|CK|CL|CM|CN|CO|CR|CS|CU|CV|CX|CY|CZ|DE|DJ|DK|DM|DO|DZ|EC|EE|EG|EH|ER|ES|ET|FI|FJ|FK|FM|FO|FR|GA|GB|GD|GE|GF|GH|GI|GL|GM|GN|GP|GQ|GR|GS|GT|GU|GW|GY|HK|HM|HN|HR|HT|HU|ID|IE|IL|IN|IO|IQ|IR|IS|IT|JM|JO|KE|KG|KH|KI|KM|KN|KP|KR|KW|KY|KZ|LA|LB|LC|LI|LK|LR|LS|LT|LU|LV|LY|MA|MC|MD|ME|MG|MH|MK|ML|MM|MN|MO|MP|MQ|MR|MS|MT|MU|MV|MW|MX|MY|MZ|NA|NC|NE|NF|NG|NI|NL|NO|NP|NR|NU|NZ|OM|PA|PE|PF|PG|PH|PK|PL|PM|PN|PR|PS|PT|PW|PY|QA|RE|RO|RS|RU|RW|SA|SB|SC|SD|SE|SG|SH|SI|SJ|SK|SL|SM|SN|SO|SR|SS|ST|SU|SV|SY|SZ|TC|TD|TF|TG|TH|TJ|TK|TL|TM|TN|TO|TP|TR|TT|TV|TW|TZ|UA|UG|UM|US|UY|UZ|VA|VC|VE|VG|VI|VN|VU|WF|WS|XC|XG|XI|XK|YE|YT|YU|ZA|ZM|ZR|ZW"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Young Adult Popolari",
+            "filters": {
+              "voteCountGte": 10,
+              "withGenres": "16",
+              "withoutGenres": "10763,10767,10751,10762",
+              "withOriginCountry": "AD|AE|AF|AG|AI|AL|AM|AN|AO|AQ|AR|AS|AT|AU|AW|AZ|BA|BB|BD|BE|BF|BG|BH|BI|BJ|BM|BN|BO|BR|BS|BT|BU|BV|BW|BY|BZ|CA|CC|CD|CF|CG|CH|CI|CK|CL|CM|CN|CO|CR|CS|CU|CV|CX|CY|CZ|DE|DJ|DK|DM|DO|DZ|EC|EE|EG|EH|ER|ES|ET|FI|FJ|FK|FM|FO|FR|GA|GB|GD|GE|GF|GH|GI|GL|GM|GN|GP|GQ|GR|GS|GT|GU|GW|GY|HK|HM|HN|HR|HT|HU|ID|IE|IL|IN|IO|IQ|IR|IS|IT|JM|JO|KE|KG|KH|KI|KM|KN|KP|KR|KW|KY|KZ|LA|LB|LC|LI|LK|LR|LS|LT|LU|LV|LY|MA|MC|MD|ME|MG|MH|MK|ML|MM|MN|MO|MP|MQ|MR|MS|MT|MU|MV|MW|MX|MY|MZ|NA|NC|NE|NF|NG|NI|NL|NO|NP|NR|NU|NZ|OM|PA|PE|PF|PG|PH|PK|PL|PM|PN|PR|PS|PT|PW|PY|QA|RE|RO|RS|RU|RW|SA|SB|SC|SD|SE|SG|SH|SI|SJ|SK|SL|SM|SN|SO|SR|SS|ST|SU|SV|SY|SZ|TC|TD|TF|TG|TH|TJ|TK|TL|TM|TN|TO|TP|TR|TT|TV|TW|TZ|UA|UG|UM|US|UY|UZ|VA|VC|VE|VG|VI|VN|VU|WF|WS|XC|XG|XI|XK|YE|YT|YU|ZA|ZM|ZR|ZW"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-family",
+        "title": "Famiglia & Kids",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-family.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 15,
+              "withGenres": "10751|10762",
+              "withoutGenres": "10763,10767,10764"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Famiglia",
+            "filters": {
+              "voteCountGte": 10,
+              "withGenres": "10751",
+              "withoutGenres": "10763,10767,10762,10764"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Kids",
+            "filters": {
+              "voteCountGte": 10,
+              "withGenres": "10762",
+              "withoutGenres": "10763,10767,10764"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-tv-docs",
+        "title": "Documentari & Musica",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-tv-docs.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "first_air_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 15,
+              "withGenres": "99",
+              "withoutGenres": "10763,10767"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 10,
+              "withGenres": "99",
+              "withoutGenres": "10763,10767"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "title": "Musica",
+            "filters": {
+              "voteCountGte": 1,
+              "withKeywords": "4344|283297",
+              "withoutGenres": "10763,10767,10764"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "genres-movie",
+    "title": "Film per generi",
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "folders": [
+      {
+        "id": "genre-movie-action",
+        "title": "Azione & Fantastico",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-action.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 500,
+              "withGenres": "28|12|37|878|14",
+              "withoutGenres": "16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 250,
+              "withGenres": "28|12|37|878|14",
+              "withoutGenres": "16"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-comedy",
+        "title": "Commedia",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-comedy.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 500,
+              "withGenres": "35",
+              "withoutGenres": "16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 250,
+              "withGenres": "35",
+              "withoutGenres": "16"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-drama",
+        "title": "Dramma",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-drama.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 500,
+              "withGenres": "18|10749",
+              "withoutGenres": "80,53,9648,27,28,12,37,878,14,16,10751,35"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 250,
+              "withGenres": "18|10749",
+              "withoutGenres": "80,53,9648,27,28,12,37,878,14,16,10751,35"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-crime",
+        "title": "Crime & Mistero",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-crime.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 500,
+              "withGenres": "80|53|9648",
+              "withoutGenres": "27,16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Popolari",
+            "filters": {
+              "voteCountGte": 100,
+              "withGenres": "80|53|9648",
+              "withoutGenres": "27,16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-thriller",
+        "title": "Thriller & Horror",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-thriller.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Thriller Recenti",
+            "filters": {
+              "voteCountGte": 25,
+              "withKeywords": "12565|209817|217282|207767|319190|298530|336497|316362",
+              "withoutGenres": "16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Thriller",
+            "filters": {
+              "voteCountGte": 5,
+              "withKeywords": "12565|209817|217282|207767|319190|298530|336497|316362",
+              "withoutGenres": "16"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Horror Recenti",
+            "filters": {
+              "voteCountGte": 500,
+              "withGenres": "27",
+              "withoutGenres": "16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Horror",
+            "filters": {
+              "voteCountGte": 250,
+              "withGenres": "27",
+              "withoutGenres": "16",
+              "withoutKeywords": "12565|209817|217282|207767|319190|298530|336497|316362"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-anime",
+        "title": "Anime & Young Adult",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-anime.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Anime Recenti",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "16",
+              "withoutGenres": "10751",
+              "withOriginCountry": "JP"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Anime Popolari",
+            "filters": {
+              "voteCountGte": 15,
+              "withGenres": "16",
+              "withoutGenres": "10751",
+              "withOriginCountry": "JP"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Young Adult Recenti",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "16",
+              "withoutGenres": "10751",
+              "withOriginCountry": "AD|AE|AF|AG|AI|AL|AM|AN|AO|AQ|AR|AS|AT|AU|AW|AZ|BA|BB|BD|BE|BF|BG|BH|BI|BJ|BM|BN|BO|BR|BS|BT|BU|BV|BW|BY|BZ|CA|CC|CD|CF|CG|CH|CI|CK|CL|CM|CN|CO|CR|CS|CU|CV|CX|CY|CZ|DE|DJ|DK|DM|DO|DZ|EC|EE|EG|EH|ER|ES|ET|FI|FJ|FK|FM|FO|FR|GA|GB|GD|GE|GF|GH|GI|GL|GM|GN|GP|GQ|GR|GS|GT|GU|GW|GY|HK|HM|HN|HR|HT|HU|ID|IE|IL|IN|IO|IQ|IR|IS|IT|JM|JO|KE|KG|KH|KI|KM|KN|KP|KR|KW|KY|KZ|LA|LB|LC|LI|LK|LR|LS|LT|LU|LV|LY|MA|MC|MD|ME|MG|MH|MK|ML|MM|MN|MO|MP|MQ|MR|MS|MT|MU|MV|MW|MX|MY|MZ|NA|NC|NE|NF|NG|NI|NL|NO|NP|NR|NU|NZ|OM|PA|PE|PF|PG|PH|PK|PL|PM|PN|PR|PS|PT|PW|PY|QA|RE|RO|RS|RU|RW|SA|SB|SC|SD|SE|SG|SH|SI|SJ|SK|SL|SM|SN|SO|SR|SS|ST|SU|SV|SY|SZ|TC|TD|TF|TG|TH|TJ|TK|TL|TM|TN|TO|TP|TR|TT|TV|TW|TZ|UA|UG|UM|US|UY|UZ|VA|VC|VE|VG|VI|VN|VU|WF|WS|XC|XG|XI|XK|YE|YT|YU|ZA|ZM|ZR|ZW"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Young Adult Popolari",
+            "filters": {
+              "voteCountGte": 25,
+              "withGenres": "16",
+              "withoutGenres": "10751",
+              "withOriginCountry": "AD|AE|AF|AG|AI|AL|AM|AN|AO|AQ|AR|AS|AT|AU|AW|AZ|BA|BB|BD|BE|BF|BG|BH|BI|BJ|BM|BN|BO|BR|BS|BT|BU|BV|BW|BY|BZ|CA|CC|CD|CF|CG|CH|CI|CK|CL|CM|CN|CO|CR|CS|CU|CV|CX|CY|CZ|DE|DJ|DK|DM|DO|DZ|EC|EE|EG|EH|ER|ES|ET|FI|FJ|FK|FM|FO|FR|GA|GB|GD|GE|GF|GH|GI|GL|GM|GN|GP|GQ|GR|GS|GT|GU|GW|GY|HK|HM|HN|HR|HT|HU|ID|IE|IL|IN|IO|IQ|IR|IS|IT|JM|JO|KE|KG|KH|KI|KM|KN|KP|KR|KW|KY|KZ|LA|LB|LC|LI|LK|LR|LS|LT|LU|LV|LY|MA|MC|MD|ME|MG|MH|MK|ML|MM|MN|MO|MP|MQ|MR|MS|MT|MU|MV|MW|MX|MY|MZ|NA|NC|NE|NF|NG|NI|NL|NO|NP|NR|NU|NZ|OM|PA|PE|PF|PG|PH|PK|PL|PM|PN|PR|PS|PT|PW|PY|QA|RE|RO|RS|RU|RW|SA|SB|SC|SD|SE|SG|SH|SI|SJ|SK|SL|SM|SN|SO|SR|SS|ST|SU|SV|SY|SZ|TC|TD|TF|TG|TH|TJ|TK|TL|TM|TN|TO|TP|TR|TT|TV|TW|TZ|UA|UG|UM|US|UY|UZ|VA|VC|VE|VG|VI|VN|VU|WF|WS|XC|XG|XI|XK|YE|YT|YU|ZA|ZM|ZR|ZW"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-family",
+        "title": "Famiglia & Kids",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-family.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 100,
+              "withGenres": "10751",
+              "withoutGenres": "53"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Famiglia",
+            "filters": {
+              "voteCountGte": 100,
+              "withGenres": "10751",
+              "withoutGenres": "53"
+            }
+          }
+        ]
+      },
+      {
+        "id": "genre-movie-docs",
+        "title": "Documentari & Musica",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/genre-movie-docs.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "primary_release_date.desc",
+            "title": "Recenti",
+            "filters": {
+              "voteCountGte": 100,
+              "withGenres": "99|10402"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Documentari",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "99"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "mediaType": "MOVIE",
+            "sortBy": "popularity.desc",
+            "title": "Musica",
+            "filters": {
+              "voteCountGte": 50,
+              "withGenres": "10402"
+            }
+          }
+        ]
+      }
+    ]
+  }
+]

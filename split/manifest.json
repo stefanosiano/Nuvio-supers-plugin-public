@@ -1,0 +1,80 @@
+{
+  "name": "Nuvio Supers Split",
+  "version": "1.11.113",
+  "description": "Nuvio plugin to fetch wanted movies and TV shows.",
+  "author": "stefano",
+  "scrapers": [
+    {
+      "id": "nuvio-supers-a-e",
+      "name": "Nuvio Supers",
+      "description": "streaming-community, vidxgo",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-a-e.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nuvio-supers-b",
+      "name": "Nuvio Supers",
+      "description": "streamingcommunityz",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-b.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nuvio-supers-c-f-j",
+      "name": "Nuvio Supers",
+      "description": "guardoseries, vixsrc, toonitalia",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-c-f-j.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nuvio-supers-d",
+      "name": "Nuvio Supers",
+      "description": "guardaseriex",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-d.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nuvio-supers-g",
+      "name": "Nuvio Supers",
+      "description": "animeunity",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-g.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    },
+    {
+      "id": "nuvio-supers-h-i",
+      "name": "Nuvio Supers",
+      "description": "animesaturn, animeworld",
+      "version": "1.11.113",
+      "filename": "providers/nuvio-supers-h-i.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true
+    }
+  ]
+}

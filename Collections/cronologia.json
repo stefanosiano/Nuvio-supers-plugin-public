@@ -1,0 +1,101 @@
+[
+  {
+    "id": "history-based",
+    "title": "In Base Alla Cronologia",
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": false,
+    "folders": [
+      {
+        "id": "history-movies-next",
+        "title": "Prossimi Film",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-movies-next.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "movie",
+            "catalogId": "recent-based-movies"
+          }
+        ]
+      },
+      {
+        "id": "history-series-next",
+        "title": "Prossime Serie",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-series-next.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "series",
+            "catalogId": "recent-based-series"
+          }
+        ]
+      },
+      {
+        "id": "history-anime-next",
+        "title": "Prossimi Anime",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-anime-next.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "series",
+            "catalogId": "recent-based-anime"
+          }
+        ]
+      },
+      {
+        "id": "history-movies-rewatch",
+        "title": "Film Da Rivedere",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-movies-rewatch.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "movie",
+            "catalogId": "watched-movies"
+          }
+        ]
+      },
+      {
+        "id": "history-series-rewatch",
+        "title": "Serie Da Rivedere",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-series-rewatch.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "series",
+            "catalogId": "watched-series"
+          }
+        ]
+      },
+      {
+        "id": "history-anime-rewatch",
+        "title": "Anime Da Rivedere",
+        "coverImageUrl": "https://raw.githubusercontent.com/stefanosiano/Nuvio-supers-plugin-public/main/Collections/covers/history-anime-rewatch.png",
+        "tileShape": "SQUARE",
+        "hideTitle": true,
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "nuvio-supers-addon",
+            "type": "series",
+            "catalogId": "watched-anime"
+          }
+        ]
+      }
+    ]
+  }
+]
